@@ -1,466 +1,147 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="motion">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Conserto de Ar-Condicionado em São Paulo | Nórdica Climatização</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conserto de Ar-Condicionado em São Paulo | Nórdica Clima</title>
 <meta name="description" content="Conserto, manutenção, limpeza e instalação de ar-condicionado em São Paulo. Atendimento no mesmo dia, 90 dias de garantia e orçamento sem compromisso.">
-<meta name="theme-color" content="#0b1f2e">
-<meta property="og:title" content="Nórdica Climatização | Conserto de Ar-Condicionado">
-<meta property="og:description" content="Seu ar-condicionado voltando a gelar, com técnico no mesmo dia e 90 dias de garantia.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1f2e'/%3E%3Cpath d='M16 6v20M8 11l16 10M24 11L8 21' stroke='%2373d0ee' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HVACBusiness","name":"Nórdica Climatização","description":"Conserto, manutenção, limpeza e instalação de ar-condicionado.","telephone":"+5511900000000","areaServed":"São Paulo, SP","openingHours":"Mo-Sa 07:00-20:00","priceRange":"$$"}
-</script>
-<style>
-:root{
-  --ink:#0b1f2e;--ink-2:#3d5566;--ice:#f2f7fa;--paper:#fff;--line:#d9e4ea;
-  --glacier:#1e8fb5;--glacier-d:#146c8a;--frost:#73d0ee;--wa:#1faa59;
-  --serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
-  --pad:clamp(1.25rem,5vw,4rem);--max:72rem;
-  --h1:clamp(2.1rem,7.2vw + .2rem,4.75rem);--h2:clamp(1.65rem,4.2vw + .3rem,3rem);
-  --r:14px;--bar:64px;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
-body{font:400 .95rem/1.6 var(--sans);color:var(--ink);background:var(--ice);overflow-x:hidden;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--glacier);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:100}
-.skip:focus{left:0}
-.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.08}
-h1{font-size:var(--h1)}h2{font-size:var(--h2)}
-h1 em,h2 em{font-style:italic;color:var(--glacier-d)}
-.eyebrow{font-size:.78rem;font-weight:500;color:var(--glacier-d);display:flex;align-items:center;gap:.6rem;margin-bottom:.9rem}
-.eyebrow::before{content:"";width:1.6rem;height:1px;background:currentColor}
-section{padding-block:clamp(2.75rem,8vw,6rem)}
-.lead{color:var(--ink-2);max-width:34rem;margin-top:1rem}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:0 1.35rem;border-radius:999px;font-weight:500;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:background .2s,transform .2s,border-color .2s}
-.btn:active{transform:scale(.98)}
-.btn-primary{background:var(--ink);color:#fff}
-.btn-primary:hover{background:var(--glacier-d)}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{background:#17924b}
-.btn-ghost{border-color:var(--ink);background:transparent}
-.btn-ghost:hover{background:var(--ink);color:#fff}
-.btn svg{width:18px;height:18px;flex:none}
-
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(242,247,250,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.scrolled{border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:56px}
-.logo{display:flex;align-items:center;gap:.55rem;font-family:var(--serif);font-size:1.2rem;letter-spacing:-.01em}
-.logo svg{width:26px;height:26px}
-.logo b{font-weight:500}.logo span{font-style:italic;color:var(--glacier-d)}
-.links{display:none;gap:1.7rem;font-size:.88rem;color:var(--ink-2)}
-.links a:hover{color:var(--ink)}
-.nav-cta{display:none}
-.burger{width:42px;height:42px;display:grid;place-content:center;gap:5px;background:none;border:0;cursor:pointer}
-.burger i{display:block;width:20px;height:1.5px;background:var(--ink);transition:transform .25s,opacity .25s}
-.burger[aria-expanded=true] i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-.burger[aria-expanded=true] i:nth-child(2){opacity:0}
-.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-.drawer{position:fixed;inset:56px 0 auto;background:var(--ice);border-bottom:1px solid var(--line);padding:.5rem var(--pad) 1.25rem;display:grid;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s}
-.drawer.open{transform:none;opacity:1;visibility:visible}
-.drawer a{padding:.85rem 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.25rem}
-@media(min-width:880px){.links{display:flex}.nav-cta{display:inline-flex;min-height:40px}.burger,.drawer{display:none}}
-
-/* hero */
-.hero{padding-top:calc(56px + clamp(1.75rem,6vw,4.5rem));padding-bottom:clamp(2rem,6vw,4rem);position:relative}
-.hero-grid{display:grid;gap:1.75rem;align-items:center}
-.hero p.lead{font-size:1rem}
-.cta-row{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem}
-.hero small{display:block;margin-top:1.1rem;color:var(--ink-2);font-size:.8rem}
-.unit{position:relative;border-radius:22px;background:linear-gradient(160deg,#0b1f2e,#143a52);padding:1.25rem 1.25rem 0;overflow:hidden;aspect-ratio:16/10;max-height:240px;color:#fff}
-.unit svg{width:100%;height:auto}
-.air line{stroke:var(--frost);stroke-width:2;stroke-linecap:round;stroke-dasharray:14 26;opacity:.0;animation:flow 2.6s ease-out 1 .5s forwards, drift 3.4s linear 3.1s infinite}
-.air line:nth-child(2){animation-delay:.7s,3.3s}.air line:nth-child(3){animation-delay:.9s,3.5s}.air line:nth-child(4){animation-delay:1.1s,3.7s}.air line:nth-child(5){animation-delay:1.3s,3.9s}
-@keyframes flow{from{opacity:0;stroke-dashoffset:40}to{opacity:.85;stroke-dashoffset:0}}
-@keyframes drift{from{stroke-dashoffset:0}to{stroke-dashoffset:-80}}
-.temp{position:absolute;right:1rem;bottom:.9rem;font-family:var(--serif);font-size:1.7rem;line-height:1}
-.temp small{display:block;font:500 .68rem/1.3 var(--sans);color:var(--frost);margin-bottom:.2rem}
-.hero-stat{display:flex;gap:1.5rem;margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}
-.hero-stat div{font-size:.78rem;color:var(--ink-2);line-height:1.35}
-.hero-stat b{display:block;font:400 1.55rem/1.1 var(--serif);color:var(--ink)}
-@media(min-width:880px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:4rem}.unit{max-height:none;aspect-ratio:4/4.2;padding-top:2.2rem}}
-
-/* services */
-.head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.5rem}
-.services{list-style:none;padding:0;border-top:1px solid var(--ink)}
-.services li{border-bottom:1px solid var(--line)}
-.services a{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;padding:1.05rem 0;align-items:center;transition:padding .25s}
-.services a:hover{padding-left:.6rem}
-.services h3{font-size:1.3rem}
-.services p{grid-column:1;color:var(--ink-2);font-size:.88rem}
-.services .ic{grid-row:1/3;grid-column:2;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--glacier-d);transition:.25s}
-.services a:hover .ic{background:var(--ink);color:#fff;border-color:var(--ink)}
-.services .ic svg{width:17px;height:17px}
-@media(min-width:880px){.services{display:grid;grid-template-columns:1fr 1fr;column-gap:4rem}.services h3{font-size:1.5rem}}
-
-/* results band */
-.band{background:var(--ink);color:#fff}
-.band .eyebrow{color:var(--frost)}
-.band h2 em{color:var(--frost)}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 1rem;margin-top:2rem}
-.nums div{border-top:1px solid rgba(255,255,255,.22);padding-top:.85rem}
-.nums b{display:block;font:400 clamp(2rem,8vw,3.4rem)/1 var(--serif)}
-.nums span{font-size:.82rem;color:#a9c0cd;display:block;margin-top:.35rem}
-.fine{font-size:.72rem;color:#7f9aab;margin-top:1.5rem}
-@media(min-width:880px){.nums{grid-template-columns:repeat(4,1fr);gap:2rem}}
-
-/* about */
-.about{display:grid;gap:1.75rem}
-.about p+p{margin-top:.9rem}
-.about p{color:var(--ink-2)}
-blockquote{font:italic 400 clamp(1.25rem,3.4vw,1.8rem)/1.3 var(--serif);border-left:2px solid var(--glacier);padding-left:1.1rem;margin-top:1.5rem}
-blockquote cite{display:block;font:500 .8rem var(--sans);color:var(--ink-2);margin-top:.7rem}
-.checks{list-style:none;padding:0;display:grid;gap:.9rem;align-self:start}
-.checks li{display:grid;grid-template-columns:22px 1fr;gap:.7rem;padding:1rem 0;border-top:1px solid var(--line)}
-.checks svg{width:20px;height:20px;color:var(--glacier);margin-top:2px}
-.checks b{font-weight:600;display:block}.checks span{font-size:.88rem;color:var(--ink-2)}
-@media(min-width:880px){.about{grid-template-columns:1fr 1fr;gap:5rem}}
-
-/* process */
-.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:0;margin-top:1.5rem}
-.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--line);position:relative}
-.steps li::before{content:counter(s);font:400 1.9rem/1 var(--serif);color:var(--glacier);width:2rem}
-.steps h3{font-size:1.25rem;margin-bottom:.25rem}
-.steps p{font-size:.9rem;color:var(--ink-2)}
-@media(min-width:880px){.steps{grid-template-columns:repeat(3,1fr);gap:2.5rem}.steps li{grid-template-columns:1fr;border-top:1px solid var(--ink)}}
-
-/* reviews */
-.rail{display:flex;gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) .5rem;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.rev{flex:0 0 82%;scroll-snap-align:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:1.25rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.1rem}
-.rev q{font:400 1.08rem/1.4 var(--serif);quotes:none}
-.rev footer{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-2)}
-.rev footer i{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:italic 400 .95rem var(--serif);flex:none}
-.rev footer b{display:block;color:var(--ink);font-weight:600}
-.stars{color:#e2a52b;letter-spacing:2px;font-size:.8rem}
-@media(min-width:880px){.rail{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}.rev{flex:none}}
-
-/* faq */
-.faq{border-top:1px solid var(--ink);margin-top:1.5rem}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem 0;font:400 1.15rem/1.3 var(--serif)}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:300 1.5rem/1 var(--sans);color:var(--glacier-d);transition:transform .25s;flex:none}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 2rem 1.15rem 0;color:var(--ink-2);font-size:.92rem}
-
-/* coverage */
-.zones{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.4rem}
-.zones span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:.35rem .85rem;font-size:.82rem}
-.pro{margin-top:2rem;padding:1.4rem;border-radius:var(--r);background:var(--paper);border:1px solid var(--line);display:grid;gap:.9rem}
-.pro h3{font-size:1.35rem}.pro p{font-size:.9rem;color:var(--ink-2)}
-@media(min-width:880px){.pro{grid-template-columns:1fr auto;align-items:center;padding:1.75rem 2rem}}
-
-/* contact */
-.contact{background:var(--paper);border-top:1px solid var(--line)}
-.c-grid{display:grid;gap:2rem}
-.phones{display:grid;gap:.4rem;margin-top:1.4rem;font:400 1.5rem/1.2 var(--serif)}
-.phones small{display:block;font:500 .75rem var(--sans);color:var(--ink-2)}
-form{display:grid;gap:.75rem}
-.row{display:grid;gap:.75rem}
-label{display:grid;gap:.3rem;font-size:.78rem;font-weight:500;color:var(--ink-2)}
-input,select,textarea{width:100%;min-height:46px;padding:.65rem .9rem;background:var(--ice);border:1px solid var(--line);border-radius:10px;font-size:1rem;transition:border-color .2s,background .2s}
-textarea{min-height:92px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--glacier);background:#fff}
-.note{font-size:.72rem;color:var(--ink-2)}
-@media(min-width:640px){.row{grid-template-columns:1fr 1fr}}
-@media(min-width:880px){.c-grid{grid-template-columns:.9fr 1.1fr;gap:5rem}}
-
-/* footer + sticky */
-footer.site{background:var(--ink);color:#a9c0cd;padding:2.25rem 0 1.5rem;font-size:.82rem}
-footer.site .logo{color:#fff;margin-bottom:.8rem}footer.site .logo span{color:var(--frost)}
-footer.site p+p{margin-top:.5rem;font-size:.72rem;color:#7f9aab}
-.dock{position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1.4fr;gap:.5rem;padding:.55rem var(--pad) calc(.55rem + env(safe-area-inset-bottom));background:rgba(242,247,250,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
-.dock.show{transform:none}
-.dock .btn{min-height:44px}
-@media(min-width:880px){.dock{display:none}body{padding-bottom:0}}
-
-
-/* ===== refinamento horizontal / mobile ===== */
-.hero{padding-bottom:1.5rem}
-.unit{max-height:150px;aspect-ratio:16/6;padding:.9rem 1rem 0}
-.temp{font-size:1.35rem}
-.hero-stat{gap:1rem;justify-content:space-between}
-.hero-stat b{font-size:1.3rem}
-.services{display:grid;grid-template-columns:1fr 1fr;column-gap:.6rem;row-gap:.6rem;border-top:0}
-.services li{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);transition:border-color .25s,transform .25s}
-.services li:hover{border-color:var(--glacier);transform:translateY(-2px)}
-.services a{grid-template-columns:1fr;padding:.9rem;gap:.55rem;height:100%;align-content:start}
-.services a:hover{padding-left:.9rem}
-.services .ic{grid-row:auto;grid-column:1;order:-1;width:34px;height:34px}
-.services h3{font-size:1.05rem;line-height:1.15}
-.services p{font-size:.76rem;line-height:1.4}
-.nums{grid-template-columns:repeat(4,1fr);gap:.6rem}
-.nums b{font-size:clamp(1.35rem,6.4vw,3.2rem)}
-.nums span{font-size:.68rem;line-height:1.3}
-.about{gap:1.4rem}
-.checks{grid-template-columns:1fr 1fr;gap:.5rem}
-.checks li{grid-template-columns:1fr;gap:.35rem;padding:.8rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
-.checks b{font-size:.84rem;line-height:1.25}.checks span{font-size:.72rem;line-height:1.35}
-.steps{grid-template-columns:repeat(3,1fr);gap:.6rem}
-.steps li{grid-template-columns:1fr;gap:.4rem;padding:.9rem .1rem 0;border-top:1px solid var(--ink)}
-.steps li::before{font-size:1.5rem}
-.steps h3{font-size:1rem}.steps p{font-size:.74rem;line-height:1.4}
-.row{grid-template-columns:1fr 1fr}
-.zones span{font-size:.76rem;padding:.3rem .7rem}
-.team{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) .4rem;scrollbar-width:none}
-.team::-webkit-scrollbar{display:none}
-.tech{flex:0 0 62%;scroll-snap-align:start;display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:.8rem}
-.tech i{width:46px;height:46px;border-radius:50%;background:linear-gradient(150deg,var(--ink),#1c4a66);color:#fff;display:grid;place-items:center;font:italic 400 1.2rem var(--serif)}
-.tech b{display:block;font-weight:600;font-size:.88rem;line-height:1.2}.tech span{font-size:.74rem;color:var(--ink-2);line-height:1.3;display:block}
-section{padding-block:clamp(2rem,6vw,5rem)}
-.lead{font-size:.92rem}
-@media(min-width:880px){
-  .unit{max-height:none;aspect-ratio:4/4.2;padding-top:2.2rem}.temp{font-size:1.7rem}
-  .services{grid-template-columns:repeat(3,1fr);gap:1rem;column-gap:1rem}
-  .services a{padding:1.4rem}.services h3{font-size:1.4rem}.services p{font-size:.88rem}
-  .checks{grid-template-columns:1fr 1fr}.checks b{font-size:.95rem}.checks span{font-size:.85rem}
-  .steps p{font-size:.9rem}.steps h3{font-size:1.3rem}
-  .tech{flex:1}.team{overflow:visible;margin:0;padding:0}
-  .nums span{font-size:.82rem}
-}
-
-/* motion */
-.rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.air line{opacity:.85}html{scroll-behavior:auto}}
-</style>
+<meta property="og:title" content="Nórdica Clima | Conserto de Ar-Condicionado em São Paulo">
+<meta property="og:description" content="Técnico no mesmo dia, 90 dias de garantia e orçamento fechado antes de começar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"Nórdica Clima","telephone":"+5511900000000","foundingDate":"2012","areaServed":"Grande São Paulo","address":{"@type":"PostalAddress","streetAddress":"Rua Exemplo, 000","addressLocality":"São Paulo","addressRegion":"SP"}}</script>
 </head>
 <body>
+<div class="pre" aria-hidden="true"><span>Nórdica <i>Clima</i></span></div><div class="prog" id="prog"></div><div class="cur" id="cur" aria-hidden="true"></div>
 <a class="skip" href="#main">Pular para o conteúdo</a>
-
-<header id="top">
-  <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="Nórdica Climatização">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b1f2e"/><path d="M16 6v20M8 11l16 10M24 11L8 21" stroke="#73d0ee" stroke-width="2" stroke-linecap="round"/></svg>
-      <b>Nórdica</b><span>Clima</span>
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="#servicos">Serviços</a><a href="#empresa">Empresa</a><a href="#processo">Como funciona</a><a href="#equipe">Equipe</a><a href="#avaliacoes">Avaliações</a><a href="#faq">Dúvidas</a>
-    </nav>
-    <a class="btn btn-primary nav-cta" href="#contato">Pedir orçamento</a>
-    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
-  </div>
-  <nav class="drawer" id="drawer" aria-label="Menu móvel">
-    <a href="#servicos">Serviços</a><a href="#empresa">Empresa</a><a href="#processo">Como funciona</a><a href="#equipe">Equipe</a><a href="#avaliacoes">Avaliações</a><a href="#faq">Dúvidas</a><a href="#contato">Orçamento</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Nórdica Clima, início">Nórdica <i>Clima</i></a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#firm">A Empresa</a>
+    <a href="#attorneys">Técnicos</a>
+    <div class="has-mega"><a href="#practice" aria-haspopup="true">Serviços</a><div class="mega" id="mega"></div></div>
+    <a href="#results">Resultados</a><a href="#reviews">Avaliações</a><a href="#faq">Dúvidas</a><a href="#locations">Regiões</a>
   </nav>
+  <a class="tel" href="tel:+5511900000000">(11) 90000-0000</a>
+  <a class="btn btn-gold sm" href="#contact">Orçamento grátis</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
 </header>
 
 <main id="main">
-<section class="hero">
+<section class="hero" id="top">
+  <div class="hero-bg" data-parallax></div>
   <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Técnicos próprios em São Paulo e região</p>
-      <h1>Seu ar-condicionado <em>volta a gelar</em> ainda hoje.</h1>
-      <p class="lead">Conserto, limpeza e instalação com diagnóstico no local, preço combinado antes de começar e 90 dias de garantia por escrito.</p>
-      <div class="cta-row">
-        <a class="btn btn-wa" href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Preciso%20de%20um%20t%C3%A9cnico%20para%20meu%20ar-condicionado." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm4.2 11.6c-.2.5-1 .9-1.4 1-.4 0-.8.2-2.7-.5a9 9 0 0 1-3.800-3.300c-.3-.4-1-1.300-1-2.400s.6-1.600.8-1.800.4-.3.6-.3h.4c.2 0 .3 0 .5.400l.7 1.600c0 .2 0 .3-.1.4l-.3.500-.2.300c-.1.200 0 .400.100.500.500.900 1.200 1.600 2 2.100.3.200.5.200.7 0l.7-.9c.2-.2.3-.2.5-.1l1.500.7c.2.100.3.2.4.300 0 .2 0 .700-.2 1.200z"/></svg>
-          Chamar no WhatsApp</a>
-        <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
-      </div>
-      <small>Atendimento de segunda a sábado, das 7h às 20h. Emergências no mesmo dia.</small>
-      <div class="hero-stat">
-        <div><b>4,9</b>nota média<br>em 1.200 avaliações</div>
-        <div><b>+4.800</b>aparelhos<br>consertados</div>
-        <div><b>90 dias</b>de garantia<br>no serviço</div>
-      </div>
+    <div class="hero-copy">
+      <p class="eyebrow">São Paulo · Ar-condicionado desde 2012</p>
+      <h1><span class="ln"><span>Conforto que</span></span><span class="ln"><span><em>volta na hora.</em></span></span></h1>
+      <p class="lead">Conserto, limpeza e instalação de ar-condicionado com diagnóstico no local e preço combinado antes de começar. Quando o calor aperta, você merece uma equipe que resolve.</p>
+      <div class="cta"><a class="btn btn-gold" href="#contact">Pedir orçamento grátis</a><a class="btn btn-line" href="#firm">Conhecer a empresa</a></div>
+      <p class="note">Atendimento no mesmo dia · 90 dias de garantia por escrito</p>
     </div>
-    <div class="unit" role="img" aria-label="Ar-condicionado split soprando ar frio">
-      <svg viewBox="0 0 320 120" aria-hidden="true">
-        <rect x="10" y="6" width="300" height="64" rx="14" fill="#f2f7fa"/>
-        <rect x="26" y="52" width="268" height="8" rx="4" fill="#cfe0e8"/>
-        <circle cx="288" cy="24" r="3" fill="#73d0ee"/>
-        <g class="air">
-          <line x1="60" y1="84" x2="48" y2="118"/><line x1="110" y1="84" x2="104" y2="118"/>
-          <line x1="160" y1="84" x2="160" y2="118"/><line x1="210" y1="84" x2="216" y2="118"/><line x1="260" y1="84" x2="272" y2="118"/>
-        </g>
-      </svg>
-      <div class="temp"><small>Ambiente</small>22°C</div>
-    </div>
+    <a class="cue" href="#practice" aria-label="Rolar para baixo"><i></i>Rolar</a><aside class="stamp" aria-hidden="true"><span>Desde</span><b>2012</b><span>São Paulo, SP</span></aside>
   </div>
 </section>
 
-<section id="servicos" class="rv">
-  <div class="wrap">
-    <div class="head"><div><p class="eyebrow">O que fazemos</p><h2>Do estalo estranho à <em>instalação completa.</em></h2></div></div>
-    <ul class="services">
-      <li><a href="#contato"><h3>Conserto e diagnóstico</h3><p>Não gela, pinga, desliga sozinho ou faz barulho.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14.7 6.3a4 4 0 0 0-5.400 5l-6 6a1.500 1.500 0 0 0 2.100 2.100l6-6a4 4 0 0 0 5-5.400l-2.300 2.300-2-.6-.6-2z"/></svg></span></a></li>
-      <li><a href="#contato"><h3>Limpeza e higienização</h3><p>Ar mais limpo, menos consumo e fim do mau cheiro.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span></a></li>
-      <li><a href="#contato"><h3>Instalação</h3><p>Split, cassete e piso-teto com acabamento limpo.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="8" rx="2"/><path d="M7 17l-1 3M12 17v3M17 17l1 3"/></svg></span></a></li>
-      <li><a href="#contato"><h3>Carga de gás e vazamentos</h3><p>Localizamos o vazamento antes de recarregar.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 12l4-3"/></svg></span></a></li>
-      <li><a href="#contato"><h3>Manutenção preventiva</h3><p>Planos mensais e laudos para residências e empresas.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></span></a></li>
-      <li><a href="#contato"><h3>Contratos para empresas</h3><p>Lojas, clínicas e escritórios com atendimento prioritário.</p><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V8l8-4 8 4v12M9 20v-6h6v6"/></svg></span></a></li>
-    </ul>
-  </div>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<section class="sec wrap" id="practice">
+  <header class="head"><p class="eyebrow">Como podemos ajudar</p><h2 class="reveal">Quando o calor aperta, <em>a gente entra em ação.</em></h2><p class="sub">Você não precisa saber o nome técnico do defeito. Comece contando o que está acontecendo.</p></header>
+  <div class="doors" id="doors"></div>
+  <a class="more" href="#contact">Ver todos os serviços →</a>
 </section>
 
-<section class="band rv" aria-labelledby="res">
-  <div class="wrap">
-    <p class="eyebrow">Resultados</p>
-    <h2 id="res">Números que <em>falam sozinhos.</em></h2>
-    <div class="nums">
-      <div><b data-n="4800" data-p="+">0</b><span>aparelhos consertados</span></div>
-      <div><b data-n="92" data-s="%">0</b><span>resolvidos na primeira visita</span></div>
-      <div><b data-n="2" data-s="h">0</b><span>tempo médio de chegada</span></div>
-      <div><b data-n="12" data-s=" anos">0</b><span>de mercado</span></div>
-    </div>
-    <p class="fine">Dados ilustrativos desta demonstração.</p>
-  </div>
+<section class="sec dark" id="results">
+  <div class="wrap"><header class="head"><p class="eyebrow">Resultados</p><h2 class="reveal">Números que <em>falam sozinhos.</em></h2></header></div>
+  <div class="auto" aria-label="Resultados"><div class="auto-track" id="resTrack"></div></div>
+  <div class="wrap res-foot"><a class="more" href="#reviews">Ver avaliações de clientes →</a>
+  <p class="fine">Dados ilustrativos desta demonstração. Prazos de atendimento variam conforme a região e a disponibilidade da equipe.</p></div>
 </section>
 
-<section id="empresa" class="rv">
-  <div class="wrap about">
-    <div>
-      <p class="eyebrow">A empresa</p>
-      <h2>Equipe própria. <em>Sem terceirizar</em> o seu problema.</h2>
-      <p class="lead" style="max-width:none">A Nórdica nasceu dentro de uma oficina de refrigeração e continua pequena de propósito: quem atende o telefone conhece o seu aparelho, e quem vai até a sua casa é o mesmo técnico que assina o laudo.</p>
-      <blockquote>“Só cobramos depois de explicar o que está quebrado e quanto vai custar.”<cite>Equipe técnica Nórdica</cite></blockquote>
-    </div>
-    <ul class="checks">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><div><b>Visita sem custo se você aprovar o conserto</b><span>O valor do diagnóstico é abatido do serviço.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><div><b>Garantia de 90 dias por escrito</b><span>Peças e mão de obra cobertas.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><div><b>Todas as marcas</b><span>Samsung, LG, Daikin, Midea, Elgin, Carrier e outras.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><div><b>Orçamento fechado antes de começar</b><span>Sem surpresa no fim do dia.</span></div></li>
-    </ul>
+<section class="sec wrap firm" id="firm">
+  <div class="firm-l reveal"><p class="eyebrow">A empresa</p><h2>Atenção de perto. <em>Técnicos de verdade.</em></h2>
+    <p>A Nórdica Clima nasceu dentro de uma oficina de refrigeração em São Paulo e trabalha exclusivamente com ar-condicionado: conserto, manutenção, limpeza e instalação, de aparelhos residenciais a sistemas comerciais.</p>
+    <p>Quem atende o seu telefone conhece o equipamento, e quem vai até a sua casa é o mesmo técnico que assina o laudo. Acompanhamos cada chamado da primeira mensagem até a garantia, sem terceirizar o seu problema.</p>
   </div>
+  <figure class="quote reveal"><blockquote>“Só cobramos depois de explicar o que está quebrado e quanto vai custar.”</blockquote><figcaption>Rogério Martins<small>Técnico responsável</small></figcaption>
+    <ul class="facts"><li><b>2012</b>Atendendo São Paulo</li><li><b>Própria</b>Equipe sem terceirizar</li><li><b>90 dias</b>De garantia escrita</li></ul></figure>
 </section>
 
-<section id="processo" class="rv" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Como funciona</p>
-    <h2>Três passos até o <em>ar frio.</em></h2>
-    <ol class="steps">
-      <li><div><h3>Você nos chama</h3><p>Descreva o problema no WhatsApp ou por telefone. Respondemos em minutos.</p></div></li>
-      <li><div><h3>Diagnóstico no local</h3><p>O técnico testa o aparelho e apresenta o valor antes de mexer em qualquer peça.</p></div></li>
-      <li><div><h3>Conserto e garantia</h3><p>Serviço feito, aparelho testado com você e garantia entregue por escrito.</p></div></li>
-    </ol>
-  </div>
+<section class="sec dark" id="attorneys">
+  <div class="wrap"><header class="head"><p class="eyebrow">Técnicos</p><h2 class="reveal">Conheça a <em>nossa equipe.</em></h2></header></div>
+  <div class="names" aria-label="Técnicos"><div class="names-track" id="namesA"></div></div>
+  <div class="names rev" aria-hidden="true"><div class="names-track" id="namesB"></div></div>
+  <div class="wrap"><a class="more" href="#contact">Falar com um técnico →</a></div>
 </section>
 
-<section id="equipe" class="rv" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Equipe</p>
-    <h2 style="margin-bottom:1.2rem">Quem vai até a <em>sua casa.</em></h2>
-    <div class="team">
-      <div class="tech"><i>R</i><div><b>Rogério M.</b><span>Técnico sênior, 15 anos, split e VRF</span></div></div>
-      <div class="tech"><i>A</i><div><b>André L.</b><span>Refrigeração e vazamentos de gás</span></div></div>
-      <div class="tech"><i>T</i><div><b>Thiago P.</b><span>Instalações e contratos comerciais</span></div></div>
-    </div>
-  </div>
+<section class="sec wrap">
+  <header class="head"><p class="eyebrow">A diferença Nórdica</p><h2 class="reveal">Você só paga <em>se aprovar o conserto.</em></h2></header>
+  <ol class="three">
+    <li class="reveal"><b>01</b><h3>Orçamento sem compromisso</h3><p>Chame pelo WhatsApp ou telefone, de segunda a sábado, das 7h às 20h. O diagnóstico é explicado antes de qualquer peça ser trocada.</p></li>
+    <li class="reveal"><b>02</b><h3>Mais de 12 anos de experiência</h3><p>Todas as marcas e modelos, de split a cassete, com peças de qualidade e técnicos treinados.</p></li>
+    <li class="reveal"><b>03</b><h3>Garantia de 90 dias</h3><p>Peças e mão de obra cobertas por escrito. Se o problema voltar dentro do prazo, voltamos sem custo.</p></li>
+  </ol>
 </section>
 
-<section id="avaliacoes" class="rv" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Avaliações</p>
-    <h2 style="margin-bottom:1.5rem">Na palavra de <em>quem já chamou.</em></h2>
-    <div class="rail">
-      <article class="rev"><div class="stars" aria-label="5 estrelas">★★★★★</div><q>Meu split parou numa onda de calor. Chegaram em duas horas, explicaram o defeito e deixaram tudo funcionando.</q><footer><i>M</i><div><b>Mariana C.</b>Moema</div></footer></article>
-      <article class="rev"><div class="stars" aria-label="5 estrelas">★★★★★</div><q>Contratamos a manutenção da clínica e nunca mais tivemos sala quente. Atendimento sério e pontual.</q><footer><i>R</i><div><b>Dr. Ricardo A.</b>Clínica, Pinheiros</div></footer></article>
-      <article class="rev"><div class="stars" aria-label="5 estrelas">★★★★★</div><q>Orçamento fechado, sem enrolação. O preço final foi exatamente o combinado.</q><footer><i>C</i><div><b>Carla T.</b>Tatuapé</div></footer></article>
-    </div>
-    <p class="fine" style="color:var(--ink-2);margin-top:1rem">Depoimentos ilustrativos desta demonstração.</p>
-  </div>
+<section class="sec dark" id="reviews">
+  <div class="wrap"><header class="head"><p class="eyebrow">Avaliações</p><h2 class="reveal">Nas <em>palavras deles.</em></h2></header>
+  <div class="revs"><ul id="revNav" role="tablist" aria-label="Clientes"></ul><blockquote id="revBody" aria-live="polite"></blockquote></div>
+  <a class="more" href="#contact">Quero um atendimento assim →</a></div>
 </section>
 
-<section id="faq" class="rv" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Dúvidas</p>
-    <h2>Perguntas <em>frequentes.</em></h2>
-    <div class="faq">
-      <details><summary>Quanto custa a visita técnica?</summary><p>A visita tem valor fixo informado no primeiro contato. Se você aprovar o conserto, ele é abatido do total.</p></details>
-      <details><summary>Vocês atendem no mesmo dia?</summary><p>Sim, na maior parte da região atendida. Chamados feitos até as 15h costumam ser atendidos no mesmo dia.</p></details>
-      <details><summary>Meu ar não está gelando. O que pode ser?</summary><p>As causas mais comuns são filtro sujo, falta de gás, capacitor queimado ou placa com defeito. Só o diagnóstico no local confirma.</p></details>
-      <details><summary>Com que frequência devo limpar o aparelho?</summary><p>Em casas, a cada 6 a 12 meses. Em comércios e ambientes com muito movimento, a cada 3 a 6 meses.</p></details>
-      <details><summary>Quais formas de pagamento?</summary><p>PIX, cartão em até 6x e boleto para empresas.</p></details>
-    </div>
-  </div>
+<section class="sec wrap" id="process">
+  <header class="head"><p class="eyebrow">Como funciona</p><h2 class="reveal">Um primeiro passo <em>sem complicação.</em></h2></header>
+  <ol class="steps">
+    <li class="reveal"><b>01</b><h3>Você nos chama</h3><p>Conte o problema pelo WhatsApp ou telefone. Respondemos em minutos e agendamos o técnico.</p></li>
+    <li class="reveal"><b>02</b><h3>Diagnóstico no local</h3><p>O técnico testa o aparelho, explica o defeito e apresenta o valor antes de mexer em qualquer peça.</p></li>
+    <li class="reveal"><b>03</b><h3>Conserto e garantia</h3><p>Serviço executado, aparelho testado junto com você e garantia entregue por escrito.</p></li>
+  </ol>
 </section>
 
-<section class="rv" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Atendimento</p>
-    <h2>Atendemos toda a <em>Grande São Paulo.</em></h2>
-    <div class="zones"><span>Zona Sul</span><span>Zona Oeste</span><span>Zona Leste</span><span>Zona Norte</span><span>Centro</span><span>Osasco</span><span>Guarulhos</span><span>Santo André</span><span>São Bernardo</span><span>Barueri</span></div>
-    <div class="pro"><div><h3>Para empresas e condomínios</h3><p>Planos de manutenção com laudo técnico, atendimento prioritário e faturamento mensal.</p></div><a class="btn btn-ghost" href="#contato">Solicitar proposta</a></div>
-  </div>
+<section class="sec dark" id="media">
+  <div class="wrap"><header class="head"><p class="eyebrow">Vídeos</p><h2 class="reveal">Veja como <em>trabalhamos.</em></h2></header><div class="vids" id="vids"></div><p class="fine" id="vidNote"></p></div>
 </section>
 
-<section id="contato" class="contact">
-  <div class="wrap c-grid">
-    <div>
-      <p class="eyebrow">Contato</p>
-      <h2>Conte o que está <em>acontecendo.</em></h2>
-      <p class="lead">Respondemos em poucos minutos, em horário comercial.</p>
-      <div class="phones"><a href="tel:+5511900000000"><small>Ligações</small>(11) 90000-0000</a><a href="https://wa.me/5511900000000" target="_blank" rel="noopener"><small>WhatsApp</small>(11) 90000-0000</a></div>
-    </div>
-    <form id="form" novalidate>
-      <div class="row"><label>Nome<input name="nome" autocomplete="name" required></label><label>Telefone<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(11) 90000-0000"></label></div>
-      <div class="row"><label>Serviço<select name="servico"><option>Conserto</option><option>Limpeza</option><option>Instalação</option><option>Carga de gás</option><option>Manutenção preventiva</option><option>Empresa / contrato</option></select></label><label>Bairro<input name="bairro" autocomplete="address-level2"></label></div>
-      <label>Descreva o problema<textarea name="msg" placeholder="Ex.: o aparelho liga, mas não gela."></textarea></label>
-      <button class="btn btn-wa" type="submit">Enviar pelo WhatsApp</button>
-      <p class="note" id="status" role="status">Ao enviar, abrimos o WhatsApp com a mensagem pronta.</p>
-    </form>
+<section class="sec wrap split" id="faq">
+  <div class="reveal"><p class="eyebrow">Dúvidas</p><h2>Precisa de mais <em>informação?</em></h2><a class="more" href="#contact">Falar com a equipe →</a></div>
+  <div class="acc" id="acc"></div>
+</section>
+
+<section class="ref wrap">
+  <h2>Para empresas e condomínios</h2><p>Também atendemos lojas, clínicas, escritórios e condomínios com contratos de manutenção preventiva, laudos técnicos e atendimento prioritário, com faturamento mensal.</p><a class="btn btn-line dk" href="tel:+5511900000000">Ligar (11) 90000-0000</a>
+</section>
+
+<section class="sec dark" id="locations">
+  <div class="wrap"><header class="head"><p class="eyebrow">Regiões</p><h2 class="reveal">Atendemos em <em>toda a Grande São Paulo.</em></h2></header>
+  <ul class="loc" id="locList"></ul>
+  <p class="fine">Atendimento na capital, incluindo Moema, Pinheiros, Tatuapé, Santana, Itaim, Vila Mariana e Mooca; Osasco, Barueri e Guarulhos; e no ABC Paulista, incluindo Santo André, São Bernardo e São Caetano.</p></div>
+</section>
+
+<section class="sec wrap split" id="contact">
+  <div class="reveal"><p class="eyebrow">Contato</p><h2>Seu próximo passo começa <em>com uma conversa.</em></h2>
+    <p>Conte o que está acontecendo com o seu aparelho. Nossa equipe responde em poucos minutos e ajuda você a entender as opções.</p>
+    <a class="bigtel" href="tel:+5511900000000">(11) 90000-0000</a><a class="bigtel sm2" href="https://wa.me/5511900000000" target="_blank" rel="noopener">WhatsApp · (11) 90000-0000</a>
   </div>
+  <form id="form" novalidate>
+    <div class="row2"><label>Nome<input name="first" autocomplete="given-name" required></label><label>Sobrenome<input name="last" autocomplete="family-name" required></label></div>
+    <div class="row2"><label>E-mail<input name="email" type="email" autocomplete="email" required></label><label>Telefone<input name="phone" type="tel" autocomplete="tel" required></label></div>
+    <div class="row2"><label>Tipo de serviço<select name="type" required><option value="">Selecione…</option><option>Conserto</option><option>Limpeza e higienização</option><option>Instalação</option><option>Carga de gás</option><option>Manutenção preventiva</option><option>Empresa ou condomínio</option><option>Outro</option></select></label>
+    <label>Prefiro contato por<select name="pref"><option>WhatsApp</option><option>Telefone</option><option>E-mail</option></select></label></div>
+    <label>Descrição do problema<textarea name="msg" rows="4" required></textarea></label>
+    <p class="fine dk">Informe marca e modelo do aparelho, se souber. Ao enviar, abrimos o WhatsApp com a mensagem pronta.</p>
+    <button class="btn btn-gold" type="submit">Pedir meu orçamento grátis</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
 </section>
 </main>
 
-<footer class="site">
-  <div class="wrap">
-    <a class="logo" href="#top"><b>Nórdica</b><span>Clima</span></a>
-    <p>Rua Exemplo, 000 · São Paulo, SP · (11) 90000-0000 · Seg a sáb, 7h às 20h</p>
-    <p>Site de demonstração. Nome, telefone, endereço, números e depoimentos são fictícios. © 2026</p>
-  </div>
-</footer>
-
-<div class="dock" id="dock">
-  <a class="btn btn-ghost" href="tel:+5511900000000">Ligar</a>
-  <a class="btn btn-wa" href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Preciso%20de%20um%20t%C3%A9cnico." target="_blank" rel="noopener">WhatsApp</a>
-</div>
-
-<script>
-(()=>{
-  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-  const header=$('header'),dock=$('#dock'),burger=$('.burger'),drawer=$('#drawer');
-  const onScroll=()=>{header.classList.toggle('scrolled',scrollY>8);dock.classList.toggle('show',scrollY>420)};
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
-  burger.addEventListener('click',()=>{const o=burger.getAttribute('aria-expanded')!=='true';burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');drawer.classList.toggle('open',o)});
-  drawer.addEventListener('click',e=>{if(e.target.closest('a')){burger.setAttribute('aria-expanded','false');drawer.classList.remove('open')}});
-
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
-    e.target.querySelectorAll('b[data-n]').forEach(count)}),{threshold:.15});
-  $$('.rv').forEach(el=>io.observe(el));
-
-  function count(el){
-    const n=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'';
-    if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=p+n.toLocaleString('pt-BR')+s;return}
-    const t0=performance.now(),d=1200;
-    const f=t=>{const k=Math.min((t-t0)/d,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=p+v.toLocaleString('pt-BR')+s;if(k<1)requestAnimationFrame(f)};
-    requestAnimationFrame(f);
-  }
-
-  $('#form').addEventListener('submit',e=>{
-    e.preventDefault();
-    const f=e.target,d=Object.fromEntries(new FormData(f)),st=$('#status');
-    if(!d.nome.trim()||d.tel.replace(/\D/g,'').length<10){st.textContent='Informe seu nome e um telefone com DDD.';(d.nome.trim()?f.tel:f.nome).focus();return}
-    const t=`Olá! Sou ${d.nome}.%0AServiço: ${d.servico}%0ABairro: ${d.bairro||'-'}%0ATelefone: ${d.tel}%0A${encodeURIComponent(d.msg||'')}`;
-    st.textContent='Abrindo o WhatsApp…';
-    open(`https://wa.me/5511900000000?text=${t}`,'_blank','noopener');
-  });
-})();
-</script>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="#top">Nórdica <i>Clima</i></a>
+  <p>Rua Exemplo, 000, São Paulo, SP · <a href="tel:+5511900000000">(11) 90000-0000</a> · Seg a sáb, 7h às 20h</p>
+  <p><a href="#firm">A Empresa</a> · <a href="#practice">Serviços</a> · <a href="#faq">Dúvidas</a> · <a href="#contact">Contato</a> · <a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">Google Meu Negócio</a></p>
+  <p class="fine">Site de demonstração. Nome, telefones, endereço, números, equipe e depoimentos são fictícios. © 2026 Nórdica Clima.</p>
+</div></footer>
+<a class="callbar" href="tel:+5511900000000">Ligar (11) 90000-0000</a>
+<script src="index.js" defer></script>
 </body>
 </html>
